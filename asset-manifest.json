@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DarckTace_Replica/static/css/main.57e06f35.css",
+    "main.js": "/DarckTace_Replica/static/js/main.cb5cf937.js",
+    "static/js/453.cef52e78.chunk.js": "/DarckTace_Replica/static/js/453.cef52e78.chunk.js",
+    "index.html": "/DarckTace_Replica/index.html",
+    "main.57e06f35.css.map": "/DarckTace_Replica/static/css/main.57e06f35.css.map",
+    "main.cb5cf937.js.map": "/DarckTace_Replica/static/js/main.cb5cf937.js.map",
+    "453.cef52e78.chunk.js.map": "/DarckTace_Replica/static/js/453.cef52e78.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57e06f35.css",
+    "static/js/main.cb5cf937.js"
+  ]
+}
